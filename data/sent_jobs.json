@@ -1,14 +1,4 @@
 {
-  "https://jobicy.com/jobs/154219-analytics-engineer-3": {
-    "first_sent_at": "2026-09-30T10:19:16.359122+00:00",
-    "title": "Analytics Engineer",
-    "company": "Alma"
-  },
-  "https://jobicy.com/jobs/154213-fde-data-engineer-space-fedd141-fedd147": {
-    "first_sent_at": "2026-09-30T10:19:16.359122+00:00",
-    "title": "FDE Data Engineer- Space (FedD141/FedD147)",
-    "company": "Defense Unicorns"
-  },
   "https://jobicy.com/jobs/154273-data-scientist-ii": {
     "first_sent_at": "2026-10-01T10:45:28.079999+00:00",
     "title": "Data Scientist II",
@@ -922,6 +912,56 @@
   "https://www.bayt.com/en/uae/jobs/applied-ai-engineer-75423163": {
     "first_sent_at": "2026-11-28T12:44:55.368564+00:00",
     "title": "Applied AI Engineer",
+    "company": "Bayt listing"
+  },
+  "https://jobicy.com/jobs/164664-data-engineer-ai-analytics-remote-contractor": {
+    "first_sent_at": "2026-11-29T12:58:48.342632+00:00",
+    "title": "Data Engineer, AI & Analytics (Remote - Contractor)",
+    "company": "Masabi"
+  },
+  "https://jobicy.com/jobs/164661-data-engineer-ai-analytics-ftc": {
+    "first_sent_at": "2026-11-29T12:58:48.342632+00:00",
+    "title": "Data Engineer, AI & Analytics (FTC)",
+    "company": "Masabi"
+  },
+  "https://www.bayt.com/en/uae/jobs/ai-engineer-75330476": {
+    "first_sent_at": "2026-11-29T12:58:48.342632+00:00",
+    "title": "AI Engineer",
+    "company": "Bayt listing"
+  },
+  "https://www.bayt.com/en/uae/jobs/post-doctoral-associate-in-the-center-for-interdisciplinary-data-science-and-artificial-intelligence-cidsai-dr-hanan-salam-75498557": {
+    "first_sent_at": "2026-11-29T12:58:48.342632+00:00",
+    "title": "Post-Doctoral Associate in the Center for Interdisciplinary Data Science and Artificial Intelligence (CIDSAI) - Dr. Hanan Salam",
+    "company": "Bayt listing"
+  },
+  "https://www.bayt.com/en/uae/jobs/marketing-analytics-artificial-intelligence-faculty-75221033": {
+    "first_sent_at": "2026-11-29T12:58:48.342632+00:00",
+    "title": "Marketing Analytics & Artificial Intelligence Faculty",
+    "company": "Bayt listing"
+  },
+  "https://www.bayt.com/en/uae/jobs/research-engineer-in-the-center-for-interdisciplinary-data-science-and-artificial-intelligence-cidsai-dr-pierre-youssef-74026184": {
+    "first_sent_at": "2026-11-29T12:58:48.342632+00:00",
+    "title": "Research Engineer in the Center for Interdisciplinary Data Science and Artificial Intelligence (CIDSAI) - Dr. Pierre Youssef",
+    "company": "Bayt listing"
+  },
+  "https://jobicy.com/jobs/150923-data-analyst-clinical-data-effectiveness": {
+    "first_sent_at": "2026-11-29T12:58:48.342632+00:00",
+    "title": "Data Analyst, Clinical Data Effectiveness",
+    "company": "Clover Health"
+  },
+  "https://jobicy.com/jobs/164102-data-engineer-7": {
+    "first_sent_at": "2026-11-29T12:58:48.342632+00:00",
+    "title": "Data Engineer",
+    "company": "Oddball"
+  },
+  "https://www.bayt.com/en/saudi-arabia/jobs/%D9%85%D9%87%D9%86%D8%AF%D8%B3-%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-5500797": {
+    "first_sent_at": "2026-11-29T12:58:48.342632+00:00",
+    "title": "Artificial Intelligence Engineer",
+    "company": "Bayt listing"
+  },
+  "https://www.bayt.com/en/saudi-arabia/jobs/%D8%B9%D8%A7%D9%84%D9%85-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-5501944": {
+    "first_sent_at": "2026-11-29T12:58:48.342632+00:00",
+    "title": "Data Scientist",
     "company": "Bayt listing"
   }
 }
