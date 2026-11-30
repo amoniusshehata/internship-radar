@@ -1,9 +1,4 @@
 {
-  "https://jobicy.com/jobs/154273-data-scientist-ii": {
-    "first_sent_at": "2026-10-01T10:45:28.079999+00:00",
-    "title": "Data Scientist II",
-    "company": "Signifyd"
-  },
   "https://jobicy.com/jobs/154478-analytics-engineer-ii-full-stack-revenue-analytics": {
     "first_sent_at": "2026-10-04T10:26:20.818512+00:00",
     "title": "Analytics Engineer II, Full Stack (Revenue Analytics)",
@@ -962,6 +957,56 @@
   "https://www.bayt.com/en/saudi-arabia/jobs/%D8%B9%D8%A7%D9%84%D9%85-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-5501944": {
     "first_sent_at": "2026-11-29T12:58:48.342632+00:00",
     "title": "Data Scientist",
+    "company": "Bayt listing"
+  },
+  "https://www.bayt.com/en/uae/jobs/generative-ai-engineer-5514860": {
+    "first_sent_at": "2026-11-30T14:57:33.207088+00:00",
+    "title": "Generative AI Engineer",
+    "company": "Bayt listing"
+  },
+  "https://www.bayt.com/en/uae/jobs/forward-deployed-ai-engineer-united-arab-emirates-bcg-x-73888174": {
+    "first_sent_at": "2026-11-30T14:57:33.207088+00:00",
+    "title": "AI Engineer, United Arab Emirates - BCG X",
+    "company": "Bayt listing"
+  },
+  "https://remoteok.com/remote-jobs/remote-data-analyst-platform-migration-veremark-1138339": {
+    "first_sent_at": "2026-11-30T14:57:33.207088+00:00",
+    "title": "Data Analyst - Platform Migration",
+    "company": "Veremark"
+  },
+  "https://www.bayt.com/en/saudi-arabia/jobs/machine-learning-engineer-75427749": {
+    "first_sent_at": "2026-11-30T14:57:33.207088+00:00",
+    "title": "Machine Learning Engineer",
+    "company": "Bayt listing"
+  },
+  "https://www.bayt.com/en/saudi-arabia/jobs/solution-engineer-edge-agentic-ai-75398009": {
+    "first_sent_at": "2026-11-30T14:57:33.207088+00:00",
+    "title": "Solution Engineer — Edge Agentic AI",
+    "company": "Bayt listing"
+  },
+  "https://www.bayt.com/en/saudi-arabia/jobs/associate-data-scientist-smp-with-saudi-aramco-75515004": {
+    "first_sent_at": "2026-11-30T14:57:33.207088+00:00",
+    "title": "Associate Data Scientist– SMP with Saudi Aramco",
+    "company": "Bayt listing"
+  },
+  "https://www.bayt.com/en/saudi-arabia/jobs/associate-data-scientist-saudi-arabia-75425713": {
+    "first_sent_at": "2026-11-30T14:57:33.207088+00:00",
+    "title": "Associate Data Scientist (Saudi Arabia)",
+    "company": "Bayt listing"
+  },
+  "https://www.bayt.com/en/saudi-arabia/jobs/data-scientist-74542579": {
+    "first_sent_at": "2026-11-30T14:57:33.207088+00:00",
+    "title": "Data Scientist",
+    "company": "Bayt listing"
+  },
+  "https://www.bayt.com/en/saudi-arabia/jobs/data-science-saudi-national-75511100": {
+    "first_sent_at": "2026-11-30T14:57:33.207088+00:00",
+    "title": "Data Science (SAUDI National)",
+    "company": "Bayt listing"
+  },
+  "https://www.bayt.com/en/saudi-arabia/jobs/agentic-ai-in-contact-center-75423373": {
+    "first_sent_at": "2026-11-30T14:57:33.207088+00:00",
+    "title": "Agentic AI in Contact Center",
     "company": "Bayt listing"
   }
 }
