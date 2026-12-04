@@ -1,9 +1,4 @@
 {
-  "https://jobicy.com/jobs/154478-analytics-engineer-ii-full-stack-revenue-analytics": {
-    "first_sent_at": "2026-10-04T10:26:20.818512+00:00",
-    "title": "Analytics Engineer II, Full Stack (Revenue Analytics)",
-    "company": "Affirm"
-  },
   "https://jobicy.com/jobs/154571-data-scientist-iii-temporary": {
     "first_sent_at": "2026-10-06T11:03:15.250123+00:00",
     "title": "Data Scientist III - Temporary",
@@ -1058,5 +1053,20 @@
     "first_sent_at": "2026-12-01T22:18:06.937627+00:00",
     "title": "Artificial Intelligence Engineer",
     "company": "Bayt listing"
+  },
+  "https://jobicy.com/jobs/166319-applied-research-scientist-ai-research": {
+    "first_sent_at": "2026-12-04T04:59:46.928199+00:00",
+    "title": "Applied Research Scientist, AI Research",
+    "company": "Descript"
+  },
+  "https://jobicy.com/jobs/165973-artemis-ai-data-rater-french-belgium": {
+    "first_sent_at": "2026-12-04T04:59:46.928199+00:00",
+    "title": "Artemis AI Data Rater - French (Belgium)",
+    "company": "Welo Global"
+  },
+  "https://jobicy.com/jobs/166425-ml-researcher": {
+    "first_sent_at": "2026-12-04T04:59:46.928199+00:00",
+    "title": "ML Researcher",
+    "company": "Nex"
   }
 }
