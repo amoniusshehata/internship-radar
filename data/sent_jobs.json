@@ -1,9 +1,4 @@
 {
-  "https://jobicy.com/jobs/154571-data-scientist-iii-temporary": {
-    "first_sent_at": "2026-10-06T11:03:15.250123+00:00",
-    "title": "Data Scientist III - Temporary",
-    "company": "Veracyte"
-  },
   "https://remotive.com/remote-jobs/software-development/software-engineer-ai-code-trainer-python-web-full-stack-2091149": {
     "first_sent_at": "2026-10-07T10:52:50.437998+00:00",
     "title": "Software Engineer / AI Code Trainer (Python, Web, Full Stack)",
@@ -1068,5 +1063,15 @@
     "first_sent_at": "2026-12-04T04:59:46.928199+00:00",
     "title": "ML Researcher",
     "company": "Nex"
+  },
+  "https://jobicy.com/jobs/152307-bap-data-analyst": {
+    "first_sent_at": "2026-12-05T12:58:53.667179+00:00",
+    "title": "BAP - Data Analyst",
+    "company": "Binance"
+  },
+  "https://remoteok.com/remote-jobs/remote-ai-marketer-sermo-1138497": {
+    "first_sent_at": "2026-12-05T12:58:53.667179+00:00",
+    "title": "AI Marketer",
+    "company": "Sermo"
   }
 }
