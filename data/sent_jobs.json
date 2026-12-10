@@ -1,9 +1,4 @@
 {
-  "https://jobicy.com/jobs/154990-analyst-gtm-analytics": {
-    "first_sent_at": "2026-10-11T10:38:29.122839+00:00",
-    "title": "Analyst, GTM Analytics",
-    "company": "Fivetran"
-  },
   "https://jobicy.com/jobs/155241-data-analyst-4": {
     "first_sent_at": "2026-10-14T09:20:09.032671+00:00",
     "title": "Data Analyst",
@@ -1093,5 +1088,10 @@
     "first_sent_at": "2026-12-09T17:40:37.401008+00:00",
     "title": "Software and Analytics Solution Specialist",
     "company": "Experian"
+  },
+  "https://jobicy.com/jobs/168269-applied-researcher-scientific-ai": {
+    "first_sent_at": "2026-12-10T19:17:22.473058+00:00",
+    "title": "Applied Researcher - Scientific AI",
+    "company": "Prime Intellect"
   }
 }
