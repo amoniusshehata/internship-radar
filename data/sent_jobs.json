@@ -1,9 +1,4 @@
 {
-  "https://jobicy.com/jobs/155241-data-analyst-4": {
-    "first_sent_at": "2026-10-14T09:20:09.032671+00:00",
-    "title": "Data Analyst",
-    "company": "RevenueCat"
-  },
   "https://remoteok.com/remote-jobs/remote-ai-trainer-imerit-technology-1137513": {
     "first_sent_at": "2026-10-16T08:47:41.450432+00:00",
     "title": "AI Trainer",
@@ -1103,5 +1098,10 @@
     "first_sent_at": "2026-12-12T19:19:56.922247+00:00",
     "title": "Forward Deployed Engineer, Applied ML and Data",
     "company": "Hopper"
+  },
+  "https://jobicy.com/jobs/168696-applied-researcher-sovereign-ai": {
+    "first_sent_at": "2026-12-13T18:51:58.879834+00:00",
+    "title": "Applied Researcher - Sovereign AI",
+    "company": "Prime Intellect"
   }
 }
