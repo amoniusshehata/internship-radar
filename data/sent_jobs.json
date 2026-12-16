@@ -1,14 +1,4 @@
 {
-  "https://jobicy.com/jobs/155537-analytics-engineer-4": {
-    "first_sent_at": "2026-10-17T08:18:05.938315+00:00",
-    "title": "Analytics Engineer",
-    "company": "Pleo"
-  },
-  "https://remoteok.com/remote-jobs/remote-associate-data-scientist-algaecal-1137531": {
-    "first_sent_at": "2026-10-17T08:18:05.938315+00:00",
-    "title": "Associate Data Scientist",
-    "company": "AlgaeCal"
-  },
   "https://jobicy.com/jobs/155646-machine-learning-engineer-ml-engineer-roleplay-sessions": {
     "first_sent_at": "2026-10-18T08:36:50.435756+00:00",
     "title": "Machine Learning Engineer / ML Engineer - Roleplay Sessions",
@@ -1103,5 +1093,15 @@
     "first_sent_at": "2026-12-16T00:02:39.843458+00:00",
     "title": "AI Software Engineer",
     "company": "Ensono"
+  },
+  "https://jobicy.com/jobs/169309-data-platform-product-analytics-engineer": {
+    "first_sent_at": "2026-12-16T15:07:10.804834+00:00",
+    "title": "Data Platform & Product Analytics Engineer",
+    "company": "Animoca Brands Limited"
+  },
+  "https://remoteok.com/remote-jobs/remote-engineering-internal-ai-transformation-elevenlabs-1138974": {
+    "first_sent_at": "2026-12-16T15:07:10.804834+00:00",
+    "title": "Engineering - Internal AI Transformation",
+    "company": "ElevenLabs"
   }
 }
