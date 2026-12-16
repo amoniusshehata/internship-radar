@@ -1,9 +1,4 @@
 {
-  "https://remoteok.com/remote-jobs/remote-ai-trainer-imerit-technology-1137513": {
-    "first_sent_at": "2026-10-16T08:47:41.450432+00:00",
-    "title": "AI Trainer",
-    "company": "iMerit Technology"
-  },
   "https://jobicy.com/jobs/155537-analytics-engineer-4": {
     "first_sent_at": "2026-10-17T08:18:05.938315+00:00",
     "title": "Analytics Engineer",
@@ -1103,5 +1098,10 @@
     "first_sent_at": "2026-12-13T18:51:58.879834+00:00",
     "title": "Applied Researcher - Sovereign AI",
     "company": "Prime Intellect"
+  },
+  "https://remoteok.com/remote-jobs/remote-ai-software-engineer-ensono-1138911": {
+    "first_sent_at": "2026-12-16T00:02:39.843458+00:00",
+    "title": "AI Software Engineer",
+    "company": "Ensono"
   }
 }
