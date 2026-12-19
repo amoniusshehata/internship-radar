@@ -1,9 +1,4 @@
 {
-  "https://jobicy.com/jobs/155897-machine-learning-engineer-7": {
-    "first_sent_at": "2026-10-20T09:12:15.795933+00:00",
-    "title": "Machine Learning Engineer",
-    "company": "Twilio"
-  },
   "https://jobicy.com/jobs/156082-765-data-analyst-healthcare-fraud": {
     "first_sent_at": "2026-10-21T09:09:40.398557+00:00",
     "title": "(765) Data Analyst (Healthcare Fraud)",
@@ -1078,5 +1073,10 @@
     "first_sent_at": "2026-12-16T15:07:10.804834+00:00",
     "title": "Engineering - Internal AI Transformation",
     "company": "ElevenLabs"
+  },
+  "https://jobicy.com/jobs/169768-full-stack-data-analyst-gtm-usa-only-100-remote": {
+    "first_sent_at": "2026-12-19T09:53:32.249713+00:00",
+    "title": "Full Stack Data Analyst - GTM (USA Only, 100% Remote)",
+    "company": "Close"
   }
 }
