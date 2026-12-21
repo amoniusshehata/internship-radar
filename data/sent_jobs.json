@@ -1,9 +1,4 @@
 {
-  "https://jobicy.com/jobs/156169-contract-sr-data-analyst-sqltelemetrybrowser-engine": {
-    "first_sent_at": "2026-10-22T09:12:15.975673+00:00",
-    "title": "Contract Sr Data Analyst (SQL,Telemetry,Browser Engine)",
-    "company": "Mozilla"
-  },
   "https://remotive.com/remote-jobs/artificial-intelligence/ai-trainer-video-annotation-2091161": {
     "first_sent_at": "2026-10-24T08:41:47.967227+00:00",
     "title": "AI Trainer - Video Annotation",
@@ -1073,5 +1068,15 @@
     "first_sent_at": "2026-12-19T09:53:32.249713+00:00",
     "title": "Full Stack Data Analyst - GTM (USA Only, 100% Remote)",
     "company": "Close"
+  },
+  "https://jobicy.com/jobs/170146-product-data-scientist-new-york": {
+    "first_sent_at": "2026-12-21T11:33:26.561686+00:00",
+    "title": "Product Data Scientist - New York",
+    "company": "Conveo.ai"
+  },
+  "https://remoteok.com/remote-jobs/remote-software-engineer-iii-ai-sdlc-engineer-remote-crowdstrike-1139276": {
+    "first_sent_at": "2026-12-21T11:33:26.561686+00:00",
+    "title": "Software Engineer III - AI SDLC Engineer (Remote)",
+    "company": "CrowdStrike"
   }
 }
