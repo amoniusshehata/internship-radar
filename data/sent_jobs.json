@@ -1,9 +1,4 @@
 {
-  "https://jobicy.com/jobs/157327-contract-sr-data-analyst-sqltelemetrybrowser-engine-2": {
-    "first_sent_at": "2026-10-28T10:23:19.888413+00:00",
-    "title": "Contract Sr Data Analyst (SQL,Telemetry,Browser Engine)",
-    "company": "Mozilla"
-  },
   "https://jobicy.com/jobs/157697-binance-accelerator-program-data-scientist-llm-trading": {
     "first_sent_at": "2026-10-29T10:43:55.731803+00:00",
     "title": "Binance Accelerator Program - Data Scientist (LLM & Trading)",
@@ -1088,5 +1083,15 @@
     "first_sent_at": "2026-12-24T11:12:06.158525+00:00",
     "title": "Audit/Accounting AI Solutions Specialist",
     "company": "Thomson Reuters"
+  },
+  "https://jobicy.com/jobs/171807-data-engineering-intern-3": {
+    "first_sent_at": "2026-12-27T10:58:08.676172+00:00",
+    "title": "Data Engineering Intern",
+    "company": "Wurl"
+  },
+  "https://jobicy.com/jobs/172010-machine-learning-phd-intern-economics": {
+    "first_sent_at": "2026-12-27T10:58:08.676172+00:00",
+    "title": "Machine Learning PhD Intern, Economics",
+    "company": "Instacart"
   }
 }
