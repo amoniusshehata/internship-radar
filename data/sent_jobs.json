@@ -1,19 +1,4 @@
 {
-  "https://jobicy.com/jobs/157904-sr-data-scientist": {
-    "first_sent_at": "2026-10-30T10:43:44.217196+00:00",
-    "title": "Sr. Data Scientist",
-    "company": "hims & hers"
-  },
-  "https://jobicy.com/jobs/157773-ai-trainers-network-basque": {
-    "first_sent_at": "2026-10-30T10:43:44.217196+00:00",
-    "title": "AI Trainers Network - Basque",
-    "company": "Welo Global"
-  },
-  "https://jobicy.com/jobs/157769-ai-trainers-network-amharic": {
-    "first_sent_at": "2026-10-30T10:43:44.217196+00:00",
-    "title": "AI Trainers Network - Amharic",
-    "company": "Welo Global"
-  },
   "https://jobicy.com/jobs/158109-sr-data-engineer-4": {
     "first_sent_at": "2026-10-31T10:13:34.405898+00:00",
     "title": "Sr. Data Engineer",
@@ -1078,5 +1063,20 @@
     "first_sent_at": "2026-12-27T10:58:08.676172+00:00",
     "title": "Machine Learning PhD Intern, Economics",
     "company": "Instacart"
+  },
+  "https://jobicy.com/jobs/172999-data-engineer-ai-analytics-remote-contractor-2": {
+    "first_sent_at": "2026-12-29T12:02:42.954576+00:00",
+    "title": "Data Engineer, AI & Analytics (Remote - Contractor)",
+    "company": "Masabi"
+  },
+  "https://jobicy.com/jobs/172995-data-engineer-ai-analytics-ftc-2": {
+    "first_sent_at": "2026-12-29T12:02:42.954576+00:00",
+    "title": "Data Engineer, AI & Analytics (FTC)",
+    "company": "Masabi"
+  },
+  "https://jobicy.com/jobs/172948-data-engineer": {
+    "first_sent_at": "2026-12-29T12:02:42.954576+00:00",
+    "title": "Data Engineer",
+    "company": "Oddball"
   }
 }
