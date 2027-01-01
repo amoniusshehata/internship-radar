@@ -1,54 +1,4 @@
 {
-  "https://jobicy.com/jobs/158437-data-analyst-12-months-contract": {
-    "first_sent_at": "2026-11-02T12:02:25.554148+00:00",
-    "title": "Data Analyst (12 months contract)",
-    "company": "Binance"
-  },
-  "https://jobicy.com/jobs/158367-ai-trainers-network-greek": {
-    "first_sent_at": "2026-11-02T12:02:25.554148+00:00",
-    "title": "AI Trainers Network - Greek",
-    "company": "Welo Global"
-  },
-  "https://jobicy.com/jobs/158364-ai-trainers-network-german": {
-    "first_sent_at": "2026-11-02T12:02:25.554148+00:00",
-    "title": "AI Trainers Network - German",
-    "company": "Welo Global"
-  },
-  "https://jobicy.com/jobs/158361-ai-trainers-network-georgian": {
-    "first_sent_at": "2026-11-02T12:02:25.554148+00:00",
-    "title": "AI Trainers Network - Georgian",
-    "company": "Welo Global"
-  },
-  "https://jobicy.com/jobs/158358-ai-trainers-network-galician": {
-    "first_sent_at": "2026-11-02T12:02:25.554148+00:00",
-    "title": "AI Trainers Network - Galician",
-    "company": "Welo Global"
-  },
-  "https://jobicy.com/jobs/158355-ai-trainers-network-french": {
-    "first_sent_at": "2026-11-02T12:02:25.554148+00:00",
-    "title": "AI Trainers Network - French",
-    "company": "Welo Global"
-  },
-  "https://jobicy.com/jobs/158354-finance-data-scientist": {
-    "first_sent_at": "2026-11-02T12:02:25.554148+00:00",
-    "title": "Finance Data Scientist",
-    "company": "Elevenlabs"
-  },
-  "https://jobicy.com/jobs/158352-ai-trainers-network-flemish": {
-    "first_sent_at": "2026-11-02T12:02:25.554148+00:00",
-    "title": "AI Trainers Network - Flemish",
-    "company": "Welo Global"
-  },
-  "https://jobicy.com/jobs/158351-analytics-engineer-6": {
-    "first_sent_at": "2026-11-02T12:02:25.554148+00:00",
-    "title": "Analytics Engineer",
-    "company": "Elevenlabs"
-  },
-  "https://jobicy.com/jobs/158348-ai-trainers-network-farsi": {
-    "first_sent_at": "2026-11-02T12:02:25.554148+00:00",
-    "title": "AI Trainers Network - Farsi",
-    "company": "Welo Global"
-  },
   "https://jobicy.com/jobs/158504-machine-learning-scientist-multimodal-ai": {
     "first_sent_at": "2026-11-03T11:39:59.272549+00:00",
     "title": "Machine Learning Scientist, Multimodal AI",
@@ -983,5 +933,10 @@
     "first_sent_at": "2026-12-31T11:57:41.568869+00:00",
     "title": "Data Engineer",
     "company": "WIN Home Inspection"
+  },
+  "https://jobicy.com/jobs/173852-applied-scientist-safety-ai": {
+    "first_sent_at": "2027-01-01T12:13:53.706845+00:00",
+    "title": "Applied Scientist, Safety AI",
+    "company": "Samsara"
   }
 }
